@@ -1,0 +1,47 @@
+[
+  {
+    "assembly_version": "3.42.0.0",
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "overflow_assignments": 200,
+    "managed_groups": 9,
+    "max_group_size": 24,
+    "scope": "Pure assignment/persistence/PID-identity regression inMono/Linux. No Windows, Sandboxie driver, broker, GUI capacity or live-terminal validation."
+  },
+  {
+    "assembly_version": "3.47.8.0",
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "overflow_assignments": 200,
+    "managed_groups": 9,
+    "max_group_size": 24,
+    "scope": "Pure assignment/persistence/PID-identity regression inMono/Linux. No Windows, Sandboxie driver, broker, GUI capacity or live-terminal validation."
+  },
+  {
+    "assembly_version": "3.48.2.0",
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "overflow_assignments": 200,
+    "managed_groups": 9,
+    "max_group_size": 24,
+    "scope": "Pure assignment/persistence/PID-identity regression inMono/Linux. No Windows, Sandboxie driver, broker, GUI capacity or live-terminal validation."
+  },
+  {
+    "assembly_version": "3.65.0.0",
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "overflow_assignments": 200,
+    "managed_groups": 9,
+    "max_group_size": 24,
+    "scope": "Pure assignment/persistence/PID-identity regression inMono/Linux. No Windows, Sandboxie driver, broker, GUI capacity or live-terminal validation."
+  },
+  {
+    "assembly_version": "3.69.10.0",
+    "checks_passed": 15,
+    "checks_failed": 0,
+    "overflow_assignments": 200,
+    "managed_groups": 9,
+    "max_group_size": 24,
+    "scope": "Pure assignment/persistence/PID-identity regression inMono/Linux. No Windows, Sandboxie driver, broker, GUI capacity or live-terminal validation."
+  }
+]
